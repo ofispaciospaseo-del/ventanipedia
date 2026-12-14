@@ -3,199 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Don Juanson - Enciclopedia Musical</title>
+  <title>Don Juanson - Ventanipedia</title>
   <style>
-    :root {
-      --bg-page: #f6f6f6;
-      --bg-content: #ffffff;
-      --border-main: #a7d7f9;
-      --border-subtle: #a2a9b1;
-      --border-light: #eaecf0;
-      --bg-infobox: #f8f9fa;
-      --bg-infobox-header: #b0c4de;
-      --bg-infobox-subheader: #dce6f2;
-      --link-blue: #0645ad;
-      --link-visited: #0b0080;
-      --link-hover: #0645ad;
-      --text-main: #202122;
-      --text-muted: #54595d;
-      --font-serif: 'Linux Libertine', 'Georgia', 'Times', 'Times New Roman', serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
-    }
+    body { margin: 0; padding: 16px; background: #f6f6f6; color: #202122; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.55; }
+    .wiki-wrap { max-width: 960px; margin: 0 auto; background: #fff; border: 1px solid #a7d7f9; padding: 20px; }
+    h1 { font-family: Georgia, serif; font-weight: normal; font-size: 28px; margin: 0 0 4px; border-bottom: 1px solid #a2a9b1; padding-bottom: 4px; }
+    .sub { font-size: 12px; color: #54595d; margin-bottom: 14px; }
+    h2 { font-family: Georgia, serif; font-weight: normal; font-size: 20px; margin: 20px 0 8px; border-bottom: 1px solid #a2a9b1; padding-bottom: 2px; }
+    .infobox { float: right; width: 270px; margin: 0 0 14px 18px; background: #f8f9fa; border: 1px solid #a2a9b1; padding: 8px; font-size: 12.5px; }
+    .infobox-title { background: #d8e8f8; font-weight: bold; text-align: center; padding: 6px; font-size: 15px; margin-bottom: 8px; }
+    .infobox table { width: 100%; border-collapse: collapse; }
+    .infobox th { text-align: left; vertical-align: top; padding: 4px; width: 38%; }
+    .infobox td { vertical-align: top; padding: 4px; border-top: 1px solid #eaecf0; }
+    .infobox th { border-top: 1px solid #eaecf0; }
+    .btn { display: block; text-align: center; margin-top: 10px; padding: 6px; background: #fff; border: 1px solid #a2a9b1; color: #0645ad; font-weight: bold; text-decoration: none; }
+    .wikitable { width: 100%; border-collapse: collapse; margin: 10px 0 16px; font-size: 13px; }
+    .wikitable th, .wikitable td { border: 1px solid #a2a9b1; padding: 6px 8px; text-align: left; }
+    .wikitable th { background: #eaecf0; }
+    blockquote { margin: 12px 0; padding: 8px 12px; background: #f8f9fa; border-left: 3px solid #a7d7f9; font-style: italic; }
+    a { color: #0645ad; }
+    @media (max-width: 700px) { .infobox { float: none; width: 100%; margin: 0 0 14px 0; } }
+  </style>
+</head>
+<body>
+  <div class="wiki-wrap">
+    <h1>Don Juanson</h1>
+    <div class="sub">De Ventanipedia — Archivo Cultural y Musical</div>
 
-    * {
-      box-sizing: border-box;
-    }
+    <aside class="infobox">
+      <div class="infobox-title">Don Juanson</div>
+      <table>
+        <tr><th>Nombre</th><td>Antonio Domingo Giovanni</td></tr>
+        <tr><th>Nacimiento</th><td>15/03/1956, Bernal, Buenos Aires</td></tr>
+        <tr><th>Género</th><td>Rock argentino, canción melódica, rock cósmico</td></tr>
+        <tr><th>Formaciones</th><td>Domos Eléctricos; Los del Éter; Don y los del Éter; Don y los Nietos del Cosmos; Don (solista)</td></tr>
+        <tr><th>Actividad</th><td>1970–retiro (reencuentro puntual en Mar del Plata c. 2012)</td></tr>
+        <tr><th>Archivo</th><td>Club Mister Kon / Jamendo</td></tr>
+      </table>
+      <a class="btn" href="https://www.jamendo.com/user/9534319/misterkong69" target="_blank" rel="noopener noreferrer">Escuchar en Jamendo</a>
+    </aside>
 
-    html {
-      scroll-behavior: smooth;
-    }
+    <p><strong>Antonio Domingo Giovanni</strong> (Bernal, 15 de marzo de 1956), conocido como <strong>Don Juanson</strong>, es un cantante, compositor y músico argentino de culto. Criado en una familia creyente —hijo de un piloto ítalo-argentino de la Fuerza Aérea y de una madre cocinera y escritora—, estudió en escuela pública y en el Conservatorio de Buenos Aires, cantando desde los 12 años en coros escolares y de iglesias.</p>
 
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      font-family: var(--font-sans);
-      font-size: 14px;
-      line-height: 1.6;
-    }
+    <h2>Trayectoria y retiro</h2>
+    <p>En 1982 tuvo un paso fugaz por <strong>B.A. Rock</strong> con <em>«Vivir, amar y seguir»</em>. El nombre <strong>Don Juanson</strong> nació entre una FM de los 80 que lo llamó «Don» en vez de «Dom» (por Domingo), «Juan» por su apellido <em>Giovanni</em>, el «son» musical y las bromas por su parecido con Don Johnson. Rechazó un contrato millonario con <strong>Sony</strong> para cantar en inglés en Estados Unidos y tocó en bares y canchas de básquet del conurbano, La Plata, Mar del Plata y la Costa Atlántica hasta retirarse. Alrededor de 2012 volvió a tocar en un par de ocasiones en Mar del Plata por partidos de fútbol invitado por amigos músicos, y ya no se volvieron a juntar.</p>
 
-    a {
-      color: var(--link-blue);
-      text-decoration: none;
-    }
+    <h2>Formaciones</h2>
+    <table class="wikitable">
+      <thead><tr><th>#</th><th>Formación</th><th>Notas</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Domos Eléctricos</strong></td><td>Arrancó a los 14 años con compañeros de secundaria (por Domingo).</td></tr>
+        <tr><td>2</td><td><strong>Los del Éter</strong></td><td>Etapa de exploración sonora y eléctrica.</td></tr>
+        <tr><td>3</td><td><strong>Don y los del Éter</strong></td><td>Consolidación al frente del grupo.</td></tr>
+        <tr><td>4</td><td><strong>Don y los Nietos del Cosmos</strong></td><td>Giro hacia lo cósmico y lo místico.</td></tr>
+        <tr><td>5</td><td><strong>Don</strong> (solista)</td><td>Presentaciones locales hasta su retiro.</td></tr>
+      </tbody>
+    </table>
 
-    a:hover {
-      text-decoration: underline;
-    }
+    <h2>Experiencia cósmica y Radio Cósmica</h2>
+    <p>Según sus relatos a distintos entrevistadores, un encuentro con seres cósmicos marcó un antes y un después y su música narra de forma no literal esas vivencias. Contó que al saborear de forma casual un alfajor de chocolate negro o conito se abrió un portal a una ciudad ancestral hermosa donde se transforma en un <strong>puma costero</strong> y todos los seres están representados por animales; a partir de eso rearmó su canción para grabar <em>«Ruta de diamantes»</em>.</p>
+    <blockquote>Según sus dichos, desde esa ciudad ancestral emitía en los 90 un programa de radio pirata llamado <em>Cósmica</em>, historia que se transformó en una leyenda urbana más de la costa argentina.</blockquote>
 
-    .mw-wrapper {
-      display: flex;
-      min-height: 100vh;
-    }
-
-    .mw-sidebar {
-      width: 176px;
-      flex-shrink: 0;
-      padding: 12px 12px 24px 16px;
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .mw-logo {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      margin-bottom: 18px;
-      padding-top: 4px;
-      text-decoration: none !important;
-      color: var(--text-main);
-    }
-
-    .mw-logo-globe {
-      width: 84px;
-      height: 84px;
-      margin-bottom: 6px;
-    }
-
-    .mw-logo-title {
-      font-family: var(--font-serif);
-      font-size: 17px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #000;
-      line-height: 1.1;
-    }
-
-    .mw-logo-subtitle {
-      font-size: 10px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .portal {
-      margin-bottom: 14px;
-    }
-
-    .portal h3 {
-      font-size: 12px;
-      font-weight: normal;
-      color: var(--text-muted);
-      margin: 0 0 4px 0;
-      padding-bottom: 3px;
-      border-bottom: 1px solid #c8ccd1;
-    }
-
-    .portal ul {
-      list-style: none;
-      margin: 0;
-      padding: 0 0 0 6px;
-    }
-
-    .portal li {
-      margin: 4px 0;
-      line-height: 1.35;
-    }
-
-    .mw-main-column {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .mw-head {
-      padding-top: 8px;
-      background: linear-gradient(to bottom, #ffffff 0%, #f6f6f6 100%);
-    }
-
-    .mw-personal-tools {
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 12px;
-      padding: 0 16px 8px 16px;
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .mw-tabs-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-right: 16px;
-    }
-
-    .mw-tabs-group {
-      display: flex;
-      align-items: flex-end;
-    }
-
-    .mw-tab {
-      display: inline-block;
-      padding: 7px 12px 6px 12px;
-      font-size: 13px;
-      border-top: 1px solid transparent;
-      border-left: 1px solid var(--border-main);
-      border-right: 1px solid var(--border-main);
-      border-bottom: 1px solid var(--border-main);
-      background-image: linear-gradient(to bottom, #ffffff 0%, #e8f2f8 100%);
-      color: var(--link-blue);
-      margin-bottom: -1px;
-      cursor: pointer;
-    }
-
-    .mw-tab.active {
-      background: #ffffff;
-      border-top: 1px solid var(--border-main);
-      border-bottom: 1px solid #ffffff;
-      color: var(--text-main);
-      font-weight: 500;
-      z-index: 2;
-    }
-
-    .mw-search-box {
-      display: flex;
-      align-items: center;
-      margin-bottom: 5px;
-    }
-
-    .mw-search-box input {
-      border: 1px solid var(--border-subtle);
-      padding: 4px 8px;
-      font-size: 13px;
-      width: 210px;
-      border-radius: 2px;
-      background: #fff;
-    }
-
-    .mw-content-container {
-      background-color: var(--bg-content);
-      border-top: 1px solid var(--border-main);
-      border-left: 1px solid var(--border-main);
-      border-bottom: 1px solid var(--border-main);
-      padding: 20px 28px
+    <h2>Obras y archivo</h2>
+    <p>Entre sus temas destacan <em>«Vivir, amar y seguir»</em>, <em>«Ruta de diamantes»</em>, <em>«Tormentosa»</em> y <em>«Vital»</em>. Sus vinilos nunca se vendieron y hoy son piezas de culto subidas a <a href="https://www.jamendo.com/user/9534319/misterkong69" target="_blank" rel="noopener noreferrer">Jamendo</a> por el <strong>Club Mister Kon</strong>, única plataforma donde se oye su música. A fines de los 90 se escribió un libro titulado <em>«Ruta de diamantes»</em> del que no quedan rastros escritos, y recientemente comenzó un podcast sobre su historia.</p>
+  </div>
+</body>
+</html>
